@@ -1,0 +1,7 @@
+Copyright (c) 2026 myh2026
+
+All rights reserved.
+
+This software and its associated documentation files (the "Software") are the proprietary and confidential information of myh2026. 
+No part of the Software may be reproduced, distributed, or modified without the prior written permission of myh2026. 
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
